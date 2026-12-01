@@ -1,4 +1,4 @@
-# Olá! Eu sou Eduardo Moreira 👋
+# Olá! Eu sou Eduardo Carvalho 👋
 
 ### 💻 Analista de Sistemas em desenvolvimento | Sistemas e Dados
 
