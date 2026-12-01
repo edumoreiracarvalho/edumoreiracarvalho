@@ -1,16 +1,49 @@
-## Hi there 👋
+# Olá! Eu sou Eduardo Moreira 👋
 
-<!--
-**edumoreiracarvalho/edumoreiracarvalho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Analista de Sistemas em desenvolvimento | Sistemas e Dados
 
-Here are some ideas to get you started:
+Sou formado em **Análise e Desenvolvimento de Sistemas (ADS)** e profissional de Tecnologia da Informação, com experiência em suporte a sistemas ERP, banco de dados, resolução de problemas e desenvolvimento.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tenho interesse em Análise de Sistemas e Análise de Dados, buscando conectar tecnologia, processos e informação para desenvolver soluções que gerem resultados.
+
+---
+
+### 🚀 Tecnologias e ferramentas
+
+- **Linguagens:** PHP, JavaScript, HTML e CSS
+- **Banco de dados:** MySQL e SQL
+- **Dados:** Power BI
+- **Automação:** n8n
+- **Ferramentas:** Git, GitHub e VS Code
+
+---
+
+### 📚 Aperfeiçoamento profissional
+
+- Desenvolvimento de sistemas com PHP
+- Consultas SQL e modelagem de banco de dados
+- Análise de dados e Power BI
+- Automação de processos com n8n
+- Versionamento de código com Git e GitHub
+
+---
+
+### 🛠️ Projetos de portfólio
+
+Estou desenvolvendo projetos práticos envolvendo:
+
+- Sistemas de gerenciamento e atendimento com PHP e MySQL
+- Consultas e análise de dados com SQL
+- Dashboards e indicadores com Power BI
+- Automação de processos com n8n
+
+---
+
+### 📫 Contato
+
+- **LinkedIn:** [Eduardo Carvalho](https://www.linkedin.com/in/eduardo-carvalho-51baa833b/)
+- **GitHub:** [@edumoreiracarvalho](https://github.com/edumoreiracarvalho)
+
+---
+
+⭐ Sempre buscando evoluir profissionalmente e transformar conhecimento em soluções!
